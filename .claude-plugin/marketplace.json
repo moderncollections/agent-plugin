@@ -1,0 +1,17 @@
+{
+  "name": "modern-collections",
+  "owner": {
+    "name": "Modern Collections",
+    "url": "https://moderncollections.io"
+  },
+  "metadata": {
+    "description": "The Modern Collections plugin: B2B debt collection from your agent."
+  },
+  "plugins": [
+    {
+      "name": "modern-collections",
+      "source": "./",
+      "description": "Review overdue B2B invoices, place approved accounts with Modern Collections and track outreach, payments, disputes and remittances."
+    }
+  ]
+}
