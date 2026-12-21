@@ -1,11 +1,20 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "modern-collections",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Review overdue B2B invoices, place approved accounts with Modern Collections and track outreach, payments, disputes and remittances.",
-  "author": { "name": "Modern Collections", "url": "https://moderncollections.io" },
+  "author": {
+    "name": "Modern Collections",
+    "url": "https://moderncollections.io"
+  },
   "homepage": "https://moderncollections.io",
   "repository": "https://github.com/moderncollections/agent-plugin",
   "license": "Apache-2.0",
-  "keywords": ["collections", "accounts-receivable", "b2b", "invoices", "mcp"]
+  "keywords": [
+    "collections",
+    "accounts-receivable",
+    "b2b",
+    "invoices",
+    "mcp"
+  ]
 }
